@@ -4335,9 +4335,9 @@
                   "acommodity": "KRW",
                   "acost": null,
                   "aquantity": {
-                    "decimalMantissa": 9742903,
+                    "decimalMantissa": 10652153,
                     "decimalPlaces": 0,
-                    "floatingPoint": 9742903
+                    "floatingPoint": 10652153
                   },
                   "astyle": {
                     "ascommodityside": "R",
@@ -4498,9 +4498,9 @@
                 "acommodity": "KRW",
                 "acost": null,
                 "aquantity": {
-                  "decimalMantissa": 9742903,
+                  "decimalMantissa": 10652153,
                   "decimalPlaces": 0,
-                  "floatingPoint": 9742903
+                  "floatingPoint": 10652153
                 },
                 "astyle": {
                   "ascommodityside": "R",
@@ -4661,9 +4661,9 @@
                 "acommodity": "KRW",
                 "acost": null,
                 "aquantity": {
-                  "decimalMantissa": 9742903,
+                  "decimalMantissa": 10652153,
                   "decimalPlaces": 0,
-                  "floatingPoint": 9742903
+                  "floatingPoint": 10652153
                 },
                 "astyle": {
                   "ascommodityside": "R",
@@ -4826,9 +4826,9 @@
                   "acommodity": "KRW",
                   "acost": null,
                   "aquantity": {
-                    "decimalMantissa": 8518730,
+                    "decimalMantissa": 9427980,
                     "decimalPlaces": 0,
-                    "floatingPoint": 8518730
+                    "floatingPoint": 9427980
                   },
                   "astyle": {
                     "ascommodityside": "R",
@@ -4989,9 +4989,9 @@
                 "acommodity": "KRW",
                 "acost": null,
                 "aquantity": {
-                  "decimalMantissa": 8518730,
+                  "decimalMantissa": 9427980,
                   "decimalPlaces": 0,
-                  "floatingPoint": 8518730
+                  "floatingPoint": 9427980
                 },
                 "astyle": {
                   "ascommodityside": "R",
@@ -5152,9 +5152,9 @@
                 "acommodity": "KRW",
                 "acost": null,
                 "aquantity": {
-                  "decimalMantissa": 8518730,
+                  "decimalMantissa": 9427980,
                   "decimalPlaces": 0,
-                  "floatingPoint": 8518730
+                  "floatingPoint": 9427980
                 },
                 "astyle": {
                   "ascommodityside": "R",
@@ -5317,9 +5317,9 @@
                   "acommodity": "KRW",
                   "acost": null,
                   "aquantity": {
-                    "decimalMantissa": 6857666,
+                    "decimalMantissa": 7766916,
                     "decimalPlaces": 0,
-                    "floatingPoint": 6857666
+                    "floatingPoint": 7766916
                   },
                   "astyle": {
                     "ascommodityside": "R",
@@ -5480,9 +5480,9 @@
                 "acommodity": "KRW",
                 "acost": null,
                 "aquantity": {
-                  "decimalMantissa": 6857666,
+                  "decimalMantissa": 7766916,
                   "decimalPlaces": 0,
-                  "floatingPoint": 6857666
+                  "floatingPoint": 7766916
                 },
                 "astyle": {
                   "ascommodityside": "R",
@@ -5643,9 +5643,9 @@
                 "acommodity": "KRW",
                 "acost": null,
                 "aquantity": {
-                  "decimalMantissa": 6857666,
+                  "decimalMantissa": 7766916,
                   "decimalPlaces": 0,
-                  "floatingPoint": 6857666
+                  "floatingPoint": 7766916
                 },
                 "astyle": {
                   "ascommodityside": "R",
@@ -6506,6 +6506,83 @@
                   "decimalMantissa": 2340000,
                   "decimalPlaces": 0,
                   "floatingPoint": 2340000
+                },
+                "astyle": {
+                  "ascommodityside": "R",
+                  "ascommodityspaced": true,
+                  "asdecimalmark": ".",
+                  "asdigitgroups": [
+                    ",",
+                    [
+                      3
+                    ]
+                  ],
+                  "asprecision": 0,
+                  "asrounding": "HardRounding"
+                }
+              }
+            ]
+          },
+          {
+            "prrAmounts": [
+              [
+                {
+                  "acommodity": "KRW",
+                  "acost": null,
+                  "aquantity": {
+                    "decimalMantissa": 909250,
+                    "decimalPlaces": 0,
+                    "floatingPoint": 909250
+                  },
+                  "astyle": {
+                    "ascommodityside": "R",
+                    "ascommodityspaced": true,
+                    "asdecimalmark": ".",
+                    "asdigitgroups": [
+                      ",",
+                      [
+                        3
+                      ]
+                    ],
+                    "asprecision": 0,
+                    "asrounding": "HardRounding"
+                  }
+                }
+              ]
+            ],
+            "prrAverage": [
+              {
+                "acommodity": "KRW",
+                "acost": null,
+                "aquantity": {
+                  "decimalMantissa": 909250,
+                  "decimalPlaces": 0,
+                  "floatingPoint": 909250
+                },
+                "astyle": {
+                  "ascommodityside": "R",
+                  "ascommodityspaced": true,
+                  "asdecimalmark": ".",
+                  "asdigitgroups": [
+                    ",",
+                    [
+                      3
+                    ]
+                  ],
+                  "asprecision": 0,
+                  "asrounding": "HardRounding"
+                }
+              }
+            ],
+            "prrName": "사업비용:사업수행비용:기타비용:광고선전비",
+            "prrTotal": [
+              {
+                "acommodity": "KRW",
+                "acost": null,
+                "aquantity": {
+                  "decimalMantissa": 909250,
+                  "decimalPlaces": 0,
+                  "floatingPoint": 909250
                 },
                 "astyle": {
                   "ascommodityside": "R",
@@ -7818,9 +7895,9 @@
                 "acommodity": "KRW",
                 "acost": null,
                 "aquantity": {
-                  "decimalMantissa": 1020047064,
+                  "decimalMantissa": 1110972064,
                   "decimalPlaces": 2,
-                  "floatingPoint": 1.020047064e7
+                  "floatingPoint": 1.110972064e7
                 },
                 "astyle": {
                   "ascommodityside": "R",
@@ -8003,9 +8080,9 @@
               "acommodity": "KRW",
               "acost": null,
               "aquantity": {
-                "decimalMantissa": 1020047064,
+                "decimalMantissa": 1110972064,
                 "decimalPlaces": 2,
-                "floatingPoint": 1.020047064e7
+                "floatingPoint": 1.110972064e7
               },
               "astyle": {
                 "ascommodityside": "R",
@@ -8188,9 +8265,9 @@
               "acommodity": "KRW",
               "acost": null,
               "aquantity": {
-                "decimalMantissa": 1020047064,
+                "decimalMantissa": 1110972064,
                 "decimalPlaces": 2,
-                "floatingPoint": 1.020047064e7
+                "floatingPoint": 1.110972064e7
               },
               "astyle": {
                 "ascommodityside": "R",
@@ -8380,9 +8457,9 @@
           "acommodity": "KRW",
           "acost": null,
           "aquantity": {
-            "decimalMantissa": -327856264,
+            "decimalMantissa": -418781264,
             "decimalPlaces": 2,
-            "floatingPoint": -3278562.64
+            "floatingPoint": -4187812.64
           },
           "astyle": {
             "ascommodityside": "R",
@@ -8841,9 +8918,9 @@
         "acommodity": "KRW",
         "acost": null,
         "aquantity": {
-          "decimalMantissa": -327856264,
+          "decimalMantissa": -418781264,
           "decimalPlaces": 2,
-          "floatingPoint": -3278562.64
+          "floatingPoint": -4187812.64
         },
         "astyle": {
           "ascommodityside": "R",
@@ -9302,9 +9379,9 @@
         "acommodity": "KRW",
         "acost": null,
         "aquantity": {
-          "decimalMantissa": -327856264,
+          "decimalMantissa": -418781264,
           "decimalPlaces": 2,
-          "floatingPoint": -3278562.64
+          "floatingPoint": -4187812.64
         },
         "astyle": {
           "ascommodityside": "R",
